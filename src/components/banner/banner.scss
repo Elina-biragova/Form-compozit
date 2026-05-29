@@ -1,0 +1,129 @@
+.banner
+{
+	position: relative;
+	z-index: 1;
+	background-image: url('@/assets/images/compozit-bg.png' );
+    background-size: cover;
+	height: 100vh;
+	width: 100%;
+}
+.banner__wrapper
+{
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+}
+.banner__subTitle
+{
+	color: #FFFFFFB2;
+	font-size: 30px;
+	margin-bottom: 35px;
+}
+.compozit__title
+{
+	font-size: 55px;
+	margin-bottom: 60px;
+	max-width: 650px;
+	line-height: 120%;
+}
+.banner__media { margin-bottom: 130px; }
+.banner__media-wrap
+{
+	display: flex;
+	align-items: center;
+
+	&:first-child { gap: 43px; }
+	&:last-child { gap: 10px; }
+}
+.banner__media-num
+{
+	display: flex;
+	gap: 10px;
+}
+
+.banner__media-num p:nth-of-type(2),
+.banner__media-num p:nth-of-type(3)
+{
+	color: #FFFFFFB2;
+}
+.banner__media-line
+{
+	position: relative;
+	width: 355px;
+	height: 2px;
+	background-color: #FFFFFF4D;
+	border-radius: 20px;
+
+	&::after
+	{
+		position: absolute;
+		content: '';
+		width: 105px;
+		height: 2px;
+		background-color: #fff;
+		border-radius: 20px;
+	}
+}
+.banner__media-pause
+{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 60px;
+	height: 60px;
+	background-color: #FFFFFF1A;
+	backdrop-filter: blur(10px);
+	border-radius: 50%;
+}
+.banner__media-arrows
+{
+	width: 150px;
+	height: 60px;
+	padding: 0 30px;
+	border-radius: 60px;
+	background-color: #FFFFFF1A;
+	backdrop-filter: blur(10px);
+}
+
+@media (max-width: 1300px)
+{
+	.banner__media { margin-bottom: 80px; }
+}
+@media (max-width: 768px)
+{
+	.banner__media-line { display: none; }
+	.banner__media-line-mob
+	{
+		display: flex;
+		margin-bottom: 30px;
+	}
+	.banner__media { margin-bottom: 10px; }
+	
+	.banner__subTitle
+	{
+		font-size: 15px;
+		margin-bottom: 20px;
+	}
+	.compozit__title
+	{
+		font-size: 25px;
+		margin-bottom: 40px;
+	}
+	.banner__media-pause
+	{
+		width: 36px;
+		height: 36px;
+	}
+	.banner__media-arrows
+	{
+		width: 78px;
+		padding: 0px 15px;
+		height: 36px;
+	}
+	img
+	{
+		width: 10px;
+		height: 10px;
+	}
+}
